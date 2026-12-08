@@ -1,19 +1,33 @@
 const Navbar = () => {
     return (
-        <header className="fixed inset-x-0 top-0 w-full z-50 bg-slate-950/80 border-b border-slate-800 backdrop-blur-md">
-            <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
-                <div className="text-lg font-semibold text-white">Akash.dev</div>
-                <nav>
-                    <ul className="flex gap-8 text-slate-300">
-                        <li><a href="#about" className="hover:text-white">Home</a></li>
-                        <li><a href="#skills" className="hover:text-white">About</a></li>
-                        <li><a href="#projects" className="hover:text-white">Projects</a></li>
-                        <li><a href="#contact" className="hover:text-white">Contact</a></li>
-                    </ul>
-                </nav>
-            </div>
+        <header className="fixed top-0 left-0 w-full z-50 bg-slate-950 border-b border-slate-800">
+            <nav className="max-w-6xl mx-auto flex items-center justify-between h-16 px-6">
+
+                <h1 className="text-xl font-bold text-white">
+                    Akash.dev
+                </h1>
+
+                <div className="flex gap-6 text-slate-400">
+                    <a href="#about" className="hover:text-white cursor-pointer">
+                        About
+                    </a>
+
+                    <a href="#skills" className="hover:text-white cursor-pointer">
+                        Skills
+                    </a>
+
+                    <a href="#projects" className="hover:text-white cursor-pointer">
+                        Projects
+                    </a>
+
+                    <a href="#contact" className="hover:text-white cursor-pointer">
+                        Contact
+                    </a>
+                </div>
+
+            </nav>
         </header>
     );
 };
+
 export default Navbar;
-    

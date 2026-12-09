@@ -19,15 +19,15 @@ const skillCategories = [
 
 const Skills = () => {
     return (
-        <section id="skills" className="bg-slate-950 text-white py-20 px-6">
+        <section id="skills" className="bg-[#1b1c1a] px-6 py-20 text-[#f2f1ec] md:py-24">
 
             <div className="max-w-6xl mx-auto">
 
-                <h2 className="text-3xl font-bold text-center mb-4">
+                <h2 className="section-title mb-4 text-center text-3xl font-bold md:text-4xl">
                     Technical Skills
                 </h2>
 
-                <p className="text-slate-400 text-center mb-12">
+                <p className="section-lead mb-12 text-center">
                     Technologies and tools I use to build applications.
                 </p>
 
@@ -36,10 +36,10 @@ const Skills = () => {
                     {skillCategories.map((category) => (
                         <div
                             key={category.title}
-                            className="bg-slate-900 border border-slate-800 rounded-xl p-6 hover:border-blue-400 transition"
+                            className="rounded-xl border border-[#3d3f38] bg-[#252623] p-6 transition hover:border-[#aeb995]"
                         >
 
-                            <h3 className="text-xl font-semibold mb-4 text-blue-400">
+                            <h3 className="mb-4 text-xl font-semibold text-[#c3cf9f]">
                                 {category.title}
                             </h3>
 
@@ -48,7 +48,7 @@ const Skills = () => {
                                 {category.skills.map((skill) => (
                                     <span
                                         key={skill}
-                                        className="bg-slate-800 text-slate-300 px-4 py-2 rounded-lg text-sm"
+                                        className="rounded-md bg-[#363832] px-4 py-2 text-sm text-[#d5d5cd]"
                                     >
                                         {skill}
                                     </span>

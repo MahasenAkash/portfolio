@@ -1,30 +1,81 @@
+import Image from "next/image";
 const Hero = () => {
     return (
-        <section className="min-h-screen bg-slate-950 text-white pt-24 flex items-center justify-center px-6">
-            <div className="text-center space-y-4">
+        <section id="hero" className="hero-backdrop flex min-h-screen items-center justify-center px-6 pb-16 pt-28 text-[#f2f1ec]">
+            <div className="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 items-center gap-12">
 
-                <p className="text-sm uppercase text-slate-400 mb-2">
-                    Hello, I'm
-                </p>
+    {/* Left Side */}
 
-                <h1 className="text-5xl md:text-7xl font-bold text-transparent bg-clip-text bg-gradient-to-r from-blue-400 to-purple-500">
-                    Akash Vidanage
-                </h1>
+    <div className="text-center md:text-left space-y-5">
 
-                <h2 className="text-slate-300  text-xl">
-                    Computer Science Student
-                </h2>
+        <p className="text-sm font-semibold uppercase tracking-[0.24em] text-[#c3cf9f]">
+            Hello, I&apos;m
+        </p>
 
-                <p className="text-slate-400  max-w-xl mx-auto">
-                    I'm a Computer Science student passionate about web development and software engineering.
-                    I enjoy building modern applications and continuously learning new technologies.
-                </p>
-                <div className=" flex justify-center mt-8 gap-6">
-                    <a href="https://github.com/dashboard" target="_blank" className="border border-slate-700 px-6 py-3 rounded-xl hover:bg-slate-800 transition">GitHub</a>
-                    <a href="https://www.linkedin.com/feed/" target="_blank" className="border border-slate-700 px-6 py-3 rounded-xl hover:bg-slate-800 transition">LinkedIn</a>
-                </div>
+        <h1 className="text-5xl font-bold tracking-tight text-[#f2f1ec] md:text-7xl">
+            Akash Vidanage
+        </h1>
 
-            </div>
+        <h2 className="text-xl font-medium text-[#d0d0c8]">
+            Computer Science Student
+        </h2>
+
+        <p className="max-w-xl leading-relaxed text-[#b8b8b0]">
+            I&apos;m a Computer Science student passionate about
+            software engineering, web development and emerging
+            technologies. I enjoy building modern applications
+            and continuously expanding my technical knowledge.
+        </p>
+
+        <div className="flex flex-wrap justify-center md:justify-start gap-4">
+
+            <a
+                href="https://github.com/MahasenAkash"
+                target="_blank"
+                rel="noopener noreferrer"
+                className="rounded-md bg-[#c3cf9f] px-6 py-3 font-semibold text-[#20211f] transition hover:bg-[#d2ddb3]"
+            >
+                GitHub
+            </a>
+
+            <a
+                href="#projects"
+                className="rounded-md border border-[#51534b] px-6 py-3 font-semibold text-[#f2f1ec] transition hover:bg-white/10"
+            >
+                View Projects
+            </a>
+
+            <a
+                href="/projects/Akash-Vidanage-CV.pdf"
+                download
+                className="rounded-md border border-[#51534b] px-6 py-3 font-semibold text-[#f2f1ec] transition hover:bg-white/10"
+            >
+                Download CV
+            </a>
+
+        </div>
+
+    </div>
+
+    {/* Right Side */}
+
+    <div className="flex justify-center">
+
+        <div className="hero-portrait-frame relative aspect-[0.925] w-64 overflow-hidden rounded-2xl border border-[#c3cf9f]/40 bg-[#20211f] md:w-[22rem]">
+
+            <Image
+                src="/projects/profile-dark.png"
+                alt="Akash Vidanage"
+                fill
+                priority
+                sizes="(max-width: 768px) 256px, 320px"
+                className="object-cover object-top"
+            />
+        </div>
+
+    </div>
+
+</div>
         </section>
     );
 };

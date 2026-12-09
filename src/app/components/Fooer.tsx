@@ -1,6 +1,6 @@
 const Footer = () => {
     return (
-        <footer className="bg-slate-950 border-t border-slate-800 text-slate-400 py-8 px-6">
+        <footer className="border-t border-[#393b36] bg-[#191a18] px-6 py-8 text-[#aaa99f]">
 
             <div className="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
 
@@ -15,23 +15,23 @@ const Footer = () => {
                         href="https://github.com/MahasenAkash"
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="hover:text-white transition"
+                        className="transition hover:text-[#c3cf9f]"
                     >
                         GitHub
                     </a>
 
                     <a
-                        href="YOUR_LINKEDIN_PROFILE_URL"
+                        href="https://www.linkedin.com/in/akash-vidanage-131761363/"
                         target="_blank"
                         rel="noopener noreferrer"
-                        className="hover:text-white transition"
+                        className="transition hover:text-[#c3cf9f]"
                     >
                         LinkedIn
                     </a>
 
                     <a
                         href="#about"
-                        className="hover:text-white transition"
+                        className="transition hover:text-[#c3cf9f]"
                     >
                         About
                     </a>

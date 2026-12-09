@@ -1,13 +1,13 @@
 const About = () => {
     return (
-        <section id="about" className="bg-slate-900 text-white py-20 px-6">
+        <section id="about" className="bg-[#20211f] px-6 py-20 text-[#f2f1ec] md:py-24">
             <div className="max-w-6xl mx-auto">
 
-                <h2 className="text-3xl font-bold text-center mb-8">
+                <h2 className="section-title mb-8 text-center text-3xl font-bold md:text-4xl">
                     About Me
                 </h2>
 
-                <p className="text-slate-400 text-center max-w-3xl mx-auto leading-relaxed">
+                <p className="mx-auto max-w-3xl text-center leading-8 text-[#b8b8b0]">
                     I am a Computer Science and Technology undergraduate at
                     Uva Wellassa University, passionate about software
                     engineering and web development. I enjoy building

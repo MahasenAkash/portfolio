@@ -1,14 +1,63 @@
 @import "tailwindcss";
 
-html{
-  scroll-behavior:smooth;
+html {
+    scroll-behavior: smooth;
 }
+
 section {
     scroll-margin-top: 64px;
 }
 
-*{
-  margin:0;
-  padding:0;
-  box-sizing:border-box;
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background: #1b1c1a;
+    color: #f2f1ec;
+}
+
+::selection {
+    background: #c3cf9f;
+    color: #1b1c1a;
+}
+
+.hero-backdrop {
+    background-color: #20211f;
+    background-image:
+        radial-gradient(circle at 8% 18%, rgba(195, 207, 159, 0.25) 0 2px, transparent 3px),
+        radial-gradient(circle at 28% 72%, rgba(195, 207, 159, 0.18) 0 3px, transparent 4px),
+        radial-gradient(circle at 48% 24%, rgba(195, 207, 159, 0.2) 0 2px, transparent 3px),
+        radial-gradient(circle at 68% 64%, rgba(195, 207, 159, 0.18) 0 2px, transparent 3px),
+        radial-gradient(circle at 88% 30%, rgba(195, 207, 159, 0.22) 0 3px, transparent 4px),
+        linear-gradient(120deg, #20211f, #252622);
+    border-bottom: 4px solid #aeb995;
+}
+
+.hero-portrait-frame {
+    box-shadow: 0 0 0 10px rgba(195, 207, 159, 0.08), 0 24px 60px rgba(0, 0, 0, 0.4);
+}
+
+.section-title {
+    letter-spacing: 0.04em;
+}
+
+.section-lead {
+    color: #aaa99f;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(25px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.animate-fade-in-up {
+    animation: fadeInUp 0.8s ease-out;
 }

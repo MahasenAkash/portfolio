@@ -48,7 +48,7 @@ const Navbar = () => {
                         href="#contact"
                         className="border border-[#c3cf9f] px-5 py-2 text-xs font-semibold uppercase tracking-[0.16em] text-[#c3cf9f] transition hover:bg-[#c3cf9f] hover:text-[#191a18]"
                     >
-                        Let's Talk
+                        Let&apos;s Talk
                     </a>
 
                 </div>

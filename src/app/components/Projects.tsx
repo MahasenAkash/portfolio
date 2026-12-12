@@ -27,7 +27,7 @@ const Projects = () => {
 
                         <div
                             key={project.title}
-                            className="group overflow-hidden rounded-xl border border-[#3d3f38] bg-[#292a27] transition duration-300 hover:-translate-y-1 hover:border-[#aeb995]"
+                            className="group flex h-full flex-col overflow-hidden rounded-xl border border-[#3d3f38] bg-[#292a27] text-left transition duration-300 hover:-translate-y-1 hover:border-[#aeb995]"
                         >
 
                             {/* Project Image */}
@@ -46,7 +46,7 @@ const Projects = () => {
 
                             {/* Project Information */}
 
-                            <div className="p-6">
+                            <div className="flex flex-1 flex-col p-6">
 
                                 <h3 className="text-xl font-bold mb-3">
                                     {project.title}
@@ -75,7 +75,7 @@ const Projects = () => {
 
                                 {/* Project Links */}
 
-                                <div className="flex flex-wrap gap-4">
+                                <div className="mt-auto flex flex-wrap gap-4">
 
                                     {project.links.map((link) => (
 

@@ -6,13 +6,13 @@ const Hero = () => {
 
     {/* Left Side */}
 
-    <div className="text-center md:text-left space-y-5">
+    <div className="mx-auto max-w-xl text-center md:mx-0 md:max-w-none md:text-left space-y-5">
 
         <p className="text-sm font-semibold uppercase tracking-[0.24em] text-[#c3cf9f]">
             Hello, I&apos;m
         </p>
 
-        <h1 className="text-5xl font-bold tracking-tight text-[#f2f1ec] md:text-7xl">
+        <h1 className="text-5xl font-bold tracking-tight text-[#f2f1ec] text-balance md:text-7xl">
             Akash Vidanage
         </h1>
 
@@ -20,11 +20,8 @@ const Hero = () => {
             Computer Science Student
         </h2>
 
-        <p className="max-w-xl leading-relaxed text-[#b8b8b0]">
-            I&apos;m a Computer Science student passionate about
-            software engineering, web development and emerging
-            technologies. I enjoy building modern applications
-            and continuously expanding my technical knowledge.
+        <p className="mx-auto max-w-xl leading-relaxed text-[#b8b8b0] md:mx-0">
+            I&apos;m a Computer Science undergraduate at Uva Wellassa University, passionate about Software Engineering, Application Development, and exploring emerging technologies. Driven by curiosity, problem-solving, and a commitment to continuous learning and building impactful software solutions.
         </p>
 
         <div className="flex flex-wrap justify-center md:justify-start gap-4">
